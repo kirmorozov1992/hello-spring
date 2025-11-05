@@ -1,0 +1,116 @@
+# -------------------------------------
+# Java & Maven
+# -------------------------------------
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# J2ME temporary files
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# ------------------------------
+# Maven
+# ------------------------------
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# ------------------------------
+# Spring Boot
+# ------------------------------
+
+# Application config overrides
+application-local.yml
+application-local.yaml
+application-local.properties
+application-dev.yml
+application-dev.yaml
+application-dev.properties
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary directories
+.spring-boot-devtools.properties
+spring.log
+
+# ------------------------------
+# IDEs
+# ------------------------------
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+.history/
+.settings/
+
+# ------------------------------
+# OS-specific
+# ------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# -------------------------------------
+# Others
+# -------------------------------------
+
+# Backup files
+*.bak
+*.swp
+*.swo
+
+# Local test data or temp dirs
+/tmp/
