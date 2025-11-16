@@ -1,5 +1,7 @@
 package com.kirmorozov1992.service;
 
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -27,6 +29,16 @@ public class AccountService {
     public Account getAccountById(Long id) {
         return accountRepository.findById(id)
         .orElseThrow(() -> new AccountNotFoundException("Can`t find account with id " + id));
+    }
+
+    public List<Account> getAll() {
+        return accountRepository.findAll();
+    }
+
+    public Account deleteById(Long id) {
+        Account account = getAccountById(id);
+        accountRepository.deleteById(id);
+        return account;
     }
 
 }

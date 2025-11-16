@@ -1,5 +1,9 @@
 package com.kirmorozov1992.controller;
+import java.util.List;
+import java.util.stream.Collectors;
+
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -41,4 +45,15 @@ public class AccountController {
         return new AccountResponseDTO(accountService.getAccountById(id));
     }
 
+    @GetMapping("/accounts")
+    public List<AccountResponseDTO> getAll() {
+        return accountService.getAll().stream()
+        .map(AccountResponseDTO::new)
+        .collect(Collectors.toList());
+    }
+
+    @DeleteMapping("accounts/{id}")
+    public AccountResponseDTO delete(@PathVariable Long id) {
+        return new AccountResponseDTO(accountService.deleteById(id));
+    }
 }
